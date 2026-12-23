@@ -104,3 +104,6 @@ Hasan Yassin — Computer Engineering student.
 
 [Download the technical report](docs/technical-report.pdf).
 
+## License
+
+Project-owned source code is available under the [MIT License](LICENSE). Third-party components and dependencies retain their respective licenses.
