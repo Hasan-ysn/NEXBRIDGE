@@ -1,0 +1,2 @@
+# NB11-002 research build: keep fixed identity probe opt-in.
+CONFIG_NB11_LIFECYCLE_PROBE=y

@@ -1,0 +1,38 @@
+# Android / Gradle
+.gradle/
+**/build/
+**/local.properties
+**/.idea/
+*.iml
+*.jks
+*.keystore
+*.apk
+
+# ESP-IDF
+firmware/build*/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/sdkconfig.nb11-diag-ab
+firmware/sdkconfig.nb11-probe
+firmware/sdkconfig.nb11-repro
+*.elf
+*.map
+*.bin
+
+# Local and sensitive material
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.pfx
+*.zip
+backups/
+dist/
+baseline_1_0/
+.vscode/
+Thumbs.db
+.DS_Store
+

@@ -1,0 +1,23 @@
+# Diagnostic boot profile: 16 MB flash at a conservative 40 MHz; disable
+# optional PSRAM until startup is proven on the connected board. The 80 MHz
+# image still reset at MSPI flash-timing setup with PSRAM disabled.
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="16MB"
+CONFIG_ESPTOOLPY_FLASHFREQ_40M=y
+CONFIG_ESPTOOLPY_FLASHFREQ="40m"
+# The connected module reports Quad SPI flash; do not select Octal/OPI DTR.
+# Use Quad DIO with STR sampling for the diagnostic image.
+# CONFIG_ESPTOOLPY_OCT_FLASH is not set
+CONFIG_ESPTOOLPY_FLASHMODE_DIO=y
+CONFIG_ESPTOOLPY_FLASH_SAMPLE_MODE_STR=y
+# CONFIG_SPIRAM is not set
+CONFIG_TINYUSB_NET_MODE_NCM=y
+CONFIG_LWIP_IP_FORWARD=y
+CONFIG_LWIP_IPV4_NAPT=y
+# Native USB-OTG and USB-Serial/JTAG share the ESP32-S3 PHY. Keep diagnostics
+# on the board's COM/UART port while TinyUSB owns the native USB connector.
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+# CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG is not set
+# CONFIG_USJ_ENABLE_USB_SERIAL_JTAG is not set
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"

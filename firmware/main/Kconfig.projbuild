@@ -1,0 +1,8 @@
+menu "NEXBRIDGE 1.1 lifecycle research"
+    config NB11_LIFECYCLE_PROBE
+        bool "Enable one-shot fixed MAC and hostname lifecycle probe"
+        default n
+        help
+            Test two fixed locally administered station identities without NVS writes.
+            Research build only; not a production identity rotation feature.
+endmenu

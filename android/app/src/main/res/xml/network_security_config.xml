@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <!--
+        Temporary setup API exception, restricted to the ESP32's USB-NCM host address.
+        HTTP is unencrypted even over a physical USB cable. Add pairing/authentication and
+        a protected channel before treating this as production credential transport.
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">192.168.7.1</domain>
+    </domain-config>
+</network-security-config>

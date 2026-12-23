@@ -1,0 +1,7 @@
+# Generated Kconfig file can contain local Wi-Fi credentials.
+/sdkconfig
+/sdkconfig.old
+
+# Build outputs.
+/build/
+/build-*/
